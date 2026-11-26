@@ -27,3 +27,42 @@ footer { padding:55px 8vw 30px; border-top:1px solid var(--line); display:flex; 
 @media (max-width:760px) { .event-card { grid-template-columns:1fr; }.event-poster-wrap { aspect-ratio:4/3; min-height:0; }.event-poster,.event-poster-empty { min-height:0; }.event-content { padding:30px 24px; } }
 .image-gallery { padding:82px 8vw 100px; background:linear-gradient(145deg,#edf2e9,#f7f6f0 76%); }.gallery-heading { max-width:940px; margin:0 auto 28px; }.gallery-heading .eyebrow { margin-bottom:12px; }.gallery-heading h2 { color:var(--ink); font-size:clamp(34px,4vw,52px); }.gallery-viewer { position:relative; max-width:940px; height:clamp(260px,42vw,480px); margin:auto; overflow:hidden; display:grid; place-items:center; background:#183d2d; border-radius:10px; }.gallery-viewer img { width:100%; height:100%; display:block; object-fit:contain; }.gallery-arrow { position:absolute; top:50%; width:44px; height:44px; display:grid; place-items:center; transform:translateY(-50%); border:1px solid #ffffff7a; border-radius:50%; color:#fff; background:#15251ecc; font-size:22px; cursor:pointer; transition:background .2s,transform .2s; }.gallery-arrow:hover { background:var(--green); }.gallery-arrow-prev { left:16px; }.gallery-arrow-next { right:16px; }.gallery-dots { display:flex; justify-content:center; gap:8px; margin-top:18px; }.gallery-dots button { width:8px; height:8px; padding:0; border:0; border-radius:10px; background:#bdc9bd; cursor:pointer; transition:width .2s,background .2s; }.gallery-dots button[aria-current="true"] { width:23px; background:var(--green); }
 @media (max-width:760px) { .image-gallery { padding:64px 7vw 75px; }.gallery-viewer { height:clamp(240px,75vw,380px); border-radius:7px; }.gallery-arrow { width:38px; height:38px; }.gallery-arrow-prev { left:10px; }.gallery-arrow-next { right:10px; } }
+
+/* Bring the campaign colors through the page and tighten large gaps. */
+.site-header { border-bottom:3px solid var(--yellow); }
+.hero { min-height:570px; padding-top:56px; padding-bottom:48px; }
+.hero-copy { padding-bottom:16px; }
+.hero-note { margin-top:42px; }
+.welcome-strip { background:var(--green); }
+.section { padding-top:88px; padding-bottom:88px; }
+.policy-grid { margin-top:56px; gap:14px; }
+.policy-card { min-height:255px; border-top:4px solid var(--green); }
+.policy-card:nth-child(2) { border-color:var(--yellow); background:#f2edda; }
+.policy-card:nth-child(3) { background:#e5eee7; }
+.story-section { padding-top:30px; }
+.image-label { background:var(--yellow); }
+.support-section { padding-top:82px; padding-bottom:82px; background:var(--green); }
+.support-card { border-bottom:5px solid var(--yellow); }
+.media-grid { margin-top:42px; }
+.button-outline { color:var(--green); border-width:2px; }
+.mpesa-hero { background:linear-gradient(135deg,#e5eee6 0%,#f2edda 100%); border-bottom:4px solid var(--yellow); }
+.mpesa-detail { padding-top:68px; padding-bottom:82px; }
+.mpesa-card { border-top-color:var(--yellow); }
+.story-hero { padding-top:68px; padding-bottom:56px; background:linear-gradient(135deg,#e5eee6 0%,#f2edda 100%); border-bottom:4px solid var(--yellow); }
+.story-profile { padding-top:68px; padding-bottom:68px; }
+.story-chapters { padding-top:46px; padding-bottom:64px; background:#e5eee7; }
+.story-chapters article { border-top-color:var(--green); border-bottom:3px solid var(--yellow); }
+.story-gallery { padding-top:72px; padding-bottom:76px; }
+.events-section { padding-top:78px; padding-bottom:88px; }
+.event-card { border-bottom:4px solid var(--yellow); }
+.event-details > div { border-top-color:#c5d2c4; }
+.image-gallery { padding-top:64px; padding-bottom:76px; background:linear-gradient(145deg,#e5eee7,#f2edda); }
+footer { border-top:4px solid var(--yellow); background:#e8eee5; }
+@media (max-width:760px) {
+  .hero { min-height:0; padding-top:42px; padding-bottom:34px; }
+  .hero-note { margin-top:30px; }
+  .section { padding-top:60px; padding-bottom:60px; }
+  .support-section { padding-top:58px; padding-bottom:58px; }
+  .story-profile { padding-top:48px; padding-bottom:48px; }
+  .events-section { padding-top:56px; padding-bottom:64px; }
+}
