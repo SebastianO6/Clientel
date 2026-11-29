@@ -66,3 +66,10 @@ footer { border-top:4px solid var(--yellow); background:#e8eee5; }
   .story-profile { padding-top:48px; padding-bottom:48px; }
   .events-section { padding-top:56px; padding-bottom:64px; }
 }
+.agenda-section { padding-top:64px; padding-bottom:64px; }
+.agenda-section .section-lead { margin-top:20px; }
+.agenda-section .policy-grid { margin-top:38px; }
+@media (max-width:760px) {
+  .agenda-section { padding-top:48px; padding-bottom:48px; }
+  .agenda-section .policy-grid { margin-top:30px; }
+}
